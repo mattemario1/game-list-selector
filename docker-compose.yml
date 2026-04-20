@@ -1,0 +1,12 @@
+services:
+  app:
+    build: .
+    ports:
+      - "3000:80"
+    volumes:
+      # Mount asset directories at runtime — no rebuild needed to swap files
+      - ./public/roms:/usr/share/nginx/html/roms
+      - ./public/saves:/usr/share/nginx/html/saves
+      - ./public/videos:/usr/share/nginx/html/videos
+      - ./public/covers:/usr/share/nginx/html/covers
+    restart: unless-stopped

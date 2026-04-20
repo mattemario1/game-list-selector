@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; background: #000; overflow: hidden; }
+    #game { width: 100%; height: 100%; }
+  </style>
+</head>
+<body>
+  <div id="game"></div>
+  <script>
+    const p = new URLSearchParams(location.search);
+    window.EJS_player        = '#game';
+    window.EJS_pathtodata    = 'https://cdn.emulatorjs.org/stable/data/';
+    window.EJS_core          = p.get('core');
+    window.EJS_gameUrl       = p.get('gameUrl');
+    window.EJS_startOnLoaded = true;
+    window.EJS_volume        = 0;
+    window.EJS_color         = '#00ff88';
+    const state = p.get('loadStateURL');
+    if (state) window.EJS_loadStateURL = state;
+  </script>
+  <script src="https://cdn.emulatorjs.org/stable/data/loader.js"></script>
+</body>
+</html>

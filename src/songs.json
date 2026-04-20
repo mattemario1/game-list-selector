@@ -1,0 +1,81 @@
+[
+  {
+    "id": "megaman2-metalman",
+    "game": "Mega Man 2",
+    "stage": "Metal Man Stage",
+    "system": "nes",
+    "rom": "/roms/megaman2.nes",
+    "saveState": "/saves/megaman2-metalman.state",
+    "image": "",
+    "youtubeUrl": "https://www.youtube.com/watch?v=fSIc5CisfHE"
+  },
+  {
+    "id": "megaman2-airman",
+    "game": "Mega Man 2",
+    "stage": "Air Man Stage",
+    "system": "nes",
+    "rom": "/roms/megaman2.nes",
+    "saveState": "/saves/megaman2-airman.state",
+    "image": "",
+    "youtubeUrl": "https://www.youtube.com/watch?v=bWWWAPVYbFs"
+  },
+  {
+    "id": "sonic1-greenhill",
+    "game": "Sonic the Hedgehog",
+    "stage": "Green Hill Zone",
+    "system": "segaMD",
+    "rom": "/roms/sonic1.md",
+    "saveState": "/saves/sonic1-greenhill.state",
+    "image": "",
+    "youtubeUrl": "https://www.youtube.com/watch?v=R6i6EfxiO0E"
+  },
+  {
+    "id": "supermarioworld-overworld",
+    "game": "Super Mario World",
+    "stage": "Overworld Theme",
+    "system": "snes",
+    "rom": "/roms/supermarioworld.sfc",
+    "saveState": "/saves/smw-overworld.state",
+    "image": "",
+    "youtubeUrl": "https://www.youtube.com/watch?v=N0-lOuKZVE8"
+  },
+  {
+    "id": "castlevania-stalker",
+    "game": "Castlevania",
+    "stage": "Stalker (Stage 1)",
+    "system": "nes",
+    "rom": "/roms/castlevania.nes",
+    "saveState": "/saves/castlevania-stage1.state",
+    "image": "",
+    "youtubeUrl": "https://www.youtube.com/watch?v=SiTdHqCHvtU"
+  },
+  {
+    "id": "contra-stage1",
+    "game": "Contra",
+    "stage": "Jungle (Stage 1)",
+    "system": "nes",
+    "rom": "/roms/contra.nes",
+    "saveState": "/saves/contra-stage1.state",
+    "image": ""
+  },
+  {
+    "id": "pokered-pallettown",
+    "game": "Pokémon Red",
+    "stage": "Pallet Town",
+    "system": "gb",
+    "rom": "/roms/pokemon_red.gb",
+    "saveState": "/saves/pokered-pallettown.state",
+    "image": "",
+    "youtubeUrl": "https://www.youtube.com/watch?v=SCPpevQxJkE"
+  },
+  {
+    "id": "metroid-brinstar",
+    "game": "Metroid",
+    "stage": "Brinstar",
+    "system": "nes",
+    "rom": "/roms/metroid.nes",
+    "saveState": "/saves/metroid-brinstar.state",
+    "image": "",
+    "youtubeUrl": "https://www.youtube.com/watch?v=3Vx6bRLROFc"
+  }
+]
